@@ -9,8 +9,6 @@ while count <= 3:
     # increase count
     count += 1
 
-    if user_number == "exit":
-        exit()
     # checking the number
     if int(user_number) < guessed_number:
         print("Too low")
@@ -18,5 +16,6 @@ while count <= 3:
         print("Too high")
     elif int(user_number) == guessed_number:
         print("correct")
+        exit()
 
     print("Try again")
