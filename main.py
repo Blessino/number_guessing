@@ -2,8 +2,11 @@ import random
 
 # generating random number
 guessed_number = random.randint(1, 100)
+
 count = 0
-while count <= 3:
+max_count = 3
+
+while count < max_count:
     # Taking user input
     user_number = input("enter number from 1 to 100 :-->  ")
     # increase count
