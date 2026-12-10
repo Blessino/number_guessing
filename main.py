@@ -21,6 +21,12 @@ while count < max_count:
         print("Too high")
     else:
         print("Congratulations! You guessed correctly.")
-        exit()
+        break
 
-    print("Try again")
+    # Display remaining attempts
+    remaining_attempts = max_count - count
+
+    if remaining_attempts > 0:
+        print(f"Try again! {remaining_attempts} attempts remaining.")
+    else:
+        print(f"Game Over! The correct number was {guessed_number}.")
